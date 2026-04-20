@@ -1,0 +1,85 @@
+:root {
+    --primary-color: #3f51b5;
+    --surface-color: #ffffff;
+    --background-color: #f4f6fb;
+    --text-color: #1f2937;
+    --success-color: #4caf50;
+    --danger-color: #f44336;
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--background-color);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px 16px;
+}
+
+h1 {
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.card {
+    border-radius: 16px;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+    background: var(--surface-color);
+    border: none;
+}
+
+.card-body {
+    padding: 28px;
+}
+
+#message {
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+
+.form-floating > .form-control {
+    height: calc(3.5rem + 2px);
+}
+
+.table-responsive {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table th {
+    font-weight: 600;
+    border-top: none;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.remove-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f44336;
+    transition: color 0.2s;
+}
+
+.remove-btn:hover {
+    color: #d32f2f;
+}
+
+.material-icons {
+    font-size: 20px;
+}
