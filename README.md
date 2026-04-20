@@ -1,4 +1,5 @@
-# Student CRUD Spring Boot Sample
+# Student Registration System
+## Vibe coding app developed using GitHub Copilot extension.
 
 This sample project provides a simple Spring Boot REST API for managing student records.
 
@@ -31,7 +32,7 @@ mvn spring-boot:run
 # Student Registration System
 
 ## 📌 About the Application
-The **Student Registration System** is a comprehensive web application designed to efficiently manage student information. It provides a user-friendly interface for handling student records with full CRUD functionality and persistent data storage.
+The **Student Registration System** is a comprehensive web application designed to efficiently manage student information. It provides a user-friendly interface for handling student records with full CRUD functionality and persistent data storage. Simply integrated the login session also.
 
 ## 🚀 Key Features
 - Add new students with personal details  
@@ -57,3 +58,7 @@ The application features a responsive and modern UI built with **Bootstrap** and
 - Secure and reliable data persistence  
 
 ## 📂 Project Purpose
+
+This project is ideal for educational institutions or as a learning project to understand full-stack development using Spring Boot and MySQL.
+
+---
